@@ -88,3 +88,47 @@ This architecture ensures offline execution, low latency, enhanced data privacy,
 
 <!--Embed the Output picture at respective places as shown below as shown below-->
 ### Output1 - Protein-Based Feature Distribution Analysis (Visit Month 0)
+<img width="1600" height="850" alt="532871840-3594443c-19d8-4241-ac21-32d15b67b703" src="https://github.com/user-attachments/assets/f673146f-521a-4105-ad1f-e9fb7060f9c5" />
+
+### Output2 - UPDRS Score Progression Analysis Over Time
+
+<img width="1200" height="600" alt="532871965-dd45309c-3a47-4a50-a83c-71eab839fa1e" src="https://github.com/user-attachments/assets/a5a026aa-d4c0-4a76-b285-5fd6418a47ed" />
+
+<img width="1280" height="720" alt="532892468-65e4deea-fd73-4104-b698-a3098027c414" src="https://github.com/user-attachments/assets/53f5415f-707e-4127-a367-a67f931850cf" />
+
+## Results and Impact
+The Offline Personal AI Assistant using LLaMA 2 was successfully implemented and evaluated to assess its effectiveness in generating intelligent responses without internet dependency. The results demonstrate that the system is capable of performing natural language understanding and response generation reliably in an offline environment.
+
+The results confirm that the Offline Personal AI Assistant using LLaMA 2 achieves its primary objective of delivering intelligent, reliable, and privacy‑preserving AI assistance without internet dependency. The impact of this work highlights its relevance for secure, offline, and resource‑constrained environments, making it suitable for real‑world adoption and future enhancements.
+
+## FUTURE ENHANCEMENTS
+Future work includes integrating voice interaction, a graphical user interface, multi‑language support, and performance optimization to enable efficient deployment on low‑resource devices.
+
+# Integration of Deep Learning Models
+The proposed Offline Personal AI Assistant integrates advanced deep learning techniques through the deployment of a large language model to enable intelligent natural language interaction. Deep learning models play a crucial role in understanding user intent, contextual reasoning, and generating coherent responses.
+
+In this project, the deep learning model LLaMA 2 is used as the core inference engine. LLaMA 2 is a transformer‑based large language model trained on vast textual data using deep neural network architectures. The model leverages multiple self‑attention layers to capture semantic relationships within user queries and produce context‑aware outputs.
+
+The integration is achieved using the Ollama runtime environment, which allows seamless execution of the deep learning model on a local system. Ollama manages model loading, memory allocation, and inference execution, enabling efficient utilization of system resources without requiring cloud‑based services.
+
+By integrating the deep learning model locally, the system ensures that all computations are performed offline, enhancing data privacy and reducing latency. This integration demonstrates the practical applicability of deep learning models in real‑world offline AI systems and highlights their ability to deliver reliable performance on consumer‑grade hardware.
+
+
+## Articles published / References
+[1] Meta AI, “**LLaMA 2: Open Foundation and Fine‑Tuned Chat Models,”* Meta AI Research, 2023.
+
+[2] Ollama Team, “**Ollama: Running Large Language Models Locally,”* Ollama Documentation, 2024.
+
+[3] D. Jurafsky and J. H. Martin, Speech and Language Processing, 3rd ed., Pearson Education, 2022.
+
+[4] T. Brown et al., “Language Models are Few‑Shot Learners,” Advances in Neural Information Processing Systems (NeurIPS), vol. 33, 2020.
+
+[5] A. Vaswani et al., “Attention Is All You Need,” Proceedings of the IEEE Conference on Neural Information Processing Systems, 2017.
+
+[6] J. Brownlee, Deep Learning for Natural Language Processing, Machine Learning Mastery, 2021.
+
+[7] S. Raschka and V. Mirjalili, Python Machine Learning, 3rd ed., Packt Publishing, 2019.
+
+[8] IEEE, “IEEE Author Guidelines for Conference Papers,” IEEE Publishing, 2023.
+
+
