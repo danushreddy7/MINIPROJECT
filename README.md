@@ -1,4 +1,4 @@
-# Miniproject
+# Miniproject-1
 ## OFFLINE PERSONAL AI ASSISSTANT USING LLAMA 2   
 An Offline Personal AI Assistant using LLaMA 2 is a locally deployed artificial intelligence system that utilizes Meta’s LLaMA 2 language model to provide conversational and task-based assistance without relying on internet connectivity, ensuring privacy, security, and customization.
 
